@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register - LUX WEAR</title>
+    <meta name="description" content="Create a new account with LUX WEAR to start shopping." />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="LUX WEAR" />
+    <link rel="canonical" href="https://example.com/register" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+    <!-- Add before closing body tag -->
+    <script src="./js/api.js"></script>
+    <script src="./js/auth.js"></script>
+  </head>
+  <body class="preload">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="./index.html" aria-label="LUX WEAR home">
+          <span class="brand-mark" aria-hidden="true">▣</span>
+          <span class="brand-name">LUX WEAR</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./features.html">Features</a></li>
+            <li><a href="./testimonials.html">Results</a></li>
+            <li><a href="./pricing.html">Pricing</a></li>
+            <li><a href="./faq.html">FAQ</a></li>
+            <li><a href="./shop.html#showcase">Shop</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-ghost" href="./login.html">Login</a>
+          <a class="btn btn-primary" href="./register.html">Register</a>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+      <nav id="mobile-menu" class="mobile-menu" hidden>
+        <ul>
+          <li><a href="./features.html">Features</a></li>
+          <li><a href="./testimonials.html">Results</a></li>
+          <li><a href="./pricing.html">Pricing</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+          <li><a href="./shop.html#showcase">Shop</a></li>
+          <li class="divider" aria-hidden="true"></li>
+          <li><a href="./login.html">Login</a></li>
+          <li><a class="btn btn-primary full" href="./register.html">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="container section">
+      <div class="auth-container">
+        <h1 class="auth-title">Create an Account</h1>
+        
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form" action="#" method="post">
+          <div class="form-group">
+            <label for="register-name">Full Name</label>
+            <input type="text" id="register-name" class="input" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" class="input" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" class="input" placeholder="••••••••" required>
+          </div>
+          <div class="form-group">
+            <label for="register-confirm-password">Confirm Password</label>
+            <input type="password" id="register-confirm-password" class="input" placeholder="••••••••" required>
+          </div>
+          <div class="form-group">
+            <label class="checkbox-container">
+              <input type="checkbox" id="terms" required>
+              <span class="checkmark"></span>
+              I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary full">Create Account</button>
+          
+          <div class="auth-divider">
+            <span>OR</span>
+          </div>
+          
+          <div class="social-login">
+            <button type="button" class="btn btn-social btn-google full">
+              <span class="social-icon">G</span>
+              Sign up with Google
+            </button>
+            <button type="button" class="btn btn-social btn-facebook full">
+              <span class="social-icon">f</span>
+              Sign up with Facebook
+            </button>
+          </div>
+          
+          <div class="auth-footer">
+            Already have an account? <a href="./login.html" class="auth-link">Login here</a>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="./index.html">
+              <span class="brand-mark">▣</span>
+              <span class="brand-name">LUX WEAR</span>
+            </a>
+            <p>Elevated essentials for modern professionals.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="./shop.html">All Products</a></li>
+              <li><a href="./shop.html">New Arrivals</a></li>
+              <li><a href="./shop.html">Best Sellers</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+              <li><a href="./careers.html">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="./faq.html">FAQ</a></li>
+              <li><a href="./shipping.html">Shipping</a></li>
+              <li><a href="./returns.html">Returns</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2023</span> LUX WEAR. All rights reserved.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">Ig</a>
+            <a href="#" aria-label="Twitter">Tw</a>
+            <a href="#" aria-label="Facebook">Fb</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Simple form validation
+      document.addEventListener('DOMContentLoaded', function() {
+        const registerForm = document.getElementById('register-form');
+        
+        registerForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const password = document.getElementById('register-password').value;
+          const confirmPassword = document.getElementById('register-confirm-password').value;
+          
+          if (password !== confirmPassword) {
+            alert('Passwords do not match!');
+            return;
+          }
+          
+          alert('Registration functionality would connect to a backend service in a real application.');
+        });
+      });
+    </script>
+  </body>
+</html>

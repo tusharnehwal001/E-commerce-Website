@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUX WEAR — Shop</title>
+    <meta name="description" content="Shop new arrivals and best-selling essentials from LUX WEAR." />
+    <link rel="canonical" href="https://example.com/shop" />
+    <meta name="theme-color" content="#6366f1" />
+    <meta property="og:title" content="LUX WEAR — Shop" />
+    <meta property="og:description" content="Shop new arrivals and best-selling essentials from LUX WEAR." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/shop" />
+    <meta property="og:image" content="/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="./index.html" aria-label="LUX WEAR home">
+          <span class="brand-mark" aria-hidden="true"><i class="fas fa-gem"></i></span>
+          <span class="brand-name">LUX WEAR</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="./features.html">Features</a></li>
+            <li><a href="./testimonials.html">Results</a></li>
+            <li><a href="./pricing.html">Pricing</a></li>
+            <li><a href="./faq.html">FAQ</a></li>
+            <li><a href="./shop.html#showcase" class="is-active">Shop</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-ghost" href="#showcase"><i class="fas fa-search"></i> Browse</a>
+          <a class="btn btn-primary" href="#showcase" data-cta><i class="fas fa-shopping-bag"></i> Shop Now</a>
+        </div>
+        <!-- Mobile menu toggle remains the same -->
+      </div>
+      <!-- Mobile menu remains the same -->
+    </header>
+
+    <main id="main">
+      <!-- Product Showcase with updated design -->
+      <section id="showcase" class="section showcase" aria-labelledby="showcase-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h1 id="showcase-heading">New Arrivals</h1>
+            <p>Discover best-selling essentials crafted for comfort and style.</p>
+          </header>
+          <div class="product-toolbar reveal" role="region" aria-label="Product filters and sorting">
+            <div class="toolbar-row">
+              <label class="field">
+                <span class="sr-only">Search products</span>
+                <input id="search" class="input" type="search" placeholder="Search products" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span class="sr-only">Filter by category</span>
+                <select id="category" class="select">
+                  <option value="all">All categories</option>
+                  <option value="tops">Tops</option>
+                  <option value="outerwear">Outerwear</option>
+                  <option value="pants">Pants</option>
+                  <option value="shoes">Shoes</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="sr-only">Sort</span>
+                <select id="sort" class="select">
+                  <option value="popularity">Sort by popularity</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating-desc">Rating: High to Low</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <!-- Product grid with items -->
+          <div id="product-grid" class="product-grid reveal is-loading" aria-live="polite">
+            <!-- Product Card 1 -->
+            <article class="product-card" tabindex="0" data-id="p1" data-title="AeroFlex Blazer" data-category="outerwear" data-price="149" data-rating="4.8" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add AeroFlex Blazer to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1516826957135-d4d6c2e0f21d?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1516826957135-d4d6c2e0f21d?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1516826957135-d4d6c2e0f21d?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1516826957135-d4d6c2e0f21d?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1516826957135-d4d6c2e0f21d?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="AeroFlex Blazer" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">AeroFlex Blazer</h3>
+                <div class="product-rating" aria-label="Rated 4.8 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.8</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$149</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p1">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p1">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p1" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Product Card 2 -->
+            <article class="product-card" tabindex="0" data-id="p2" data-title="SilkSoft Crew" data-category="tops" data-price="59" data-rating="4.6" data-stock="low">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add SilkSoft Crew to wishlist">♥</button>
+                <span class="stock low">Low stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="SilkSoft Crew" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">SilkSoft Crew</h3>
+                <div class="product-rating" aria-label="Rated 4.6 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.6</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$59</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p2">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p2">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p2" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Product Card 3 -->
+            <article class="product-card" tabindex="0" data-id="p3" data-title="CloudForm Chinos" data-category="pants" data-price="89" data-rating="4.7" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add CloudForm Chinos to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1596755094514-f87e8bc6b95c?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1596755094514-f87e8bc6b95c?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1596755094514-f87e8bc6b95c?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1596755094514-f87e8bc6b95c?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1596755094514-f87e8bc6b95c?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="CloudForm Chinos" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">CloudForm Chinos</h3>
+                <div class="product-rating" aria-label="Rated 4.7 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.7</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$89</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p3">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p3">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p3" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Product Card 4 -->
+            <article class="product-card" tabindex="0" data-id="p4" data-title="ThermaShield Jacket" data-category="outerwear" data-price="199" data-rating="4.9" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add ThermaShield Jacket to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1509631179647-0177331693ae?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1509631179647-0177331693ae?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1509631179647-0177331693ae?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1509631179647-0177331693ae?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="ThermaShield Jacket" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">ThermaShield Jacket</h3>
+                <div class="product-rating" aria-label="Rated 4.9 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.9</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$199</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p4">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p4">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p4" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Product Card 5 -->
+            <article class="product-card" tabindex="0" data-id="p5" data-title="Stride Knit Sneakers" data-category="shoes" data-price="129" data-rating="4.5" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Stride Knit Sneakers to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Stride Knit Sneakers" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Stride Knit Sneakers</h3>
+                <div class="product-rating" aria-label="Rated 4.5 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.5</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$129</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p5">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p5">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p5" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Product Card 6 (Out of stock) -->
+            <article class="product-card" tabindex="0" data-id="p6" data-title="Cashmere Blend Tee" data-category="tops" data-price="79" data-rating="4.4" data-stock="out">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Cashmere Blend Tee to wishlist">♥</button>
+                <span class="stock out">Out of stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1520975599570-8df2f42f1d79?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1520975599570-8df2f42f1d79?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1520975599570-8df2f42f1d79?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1520975599570-8df2f42f1d79?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1520975599570-8df2f42f1d79?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Cashmere Blend Tee" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Cashmere Blend Tee</h3>
+                <div class="product-rating" aria-label="Rated 4.4 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.4</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$79</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p6" disabled aria-disabled="true">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p6">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p6" disabled />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- NEW PRODUCTS ADDED BELOW -->
+            
+            <!-- Product Card 7 (New Tops Product) -->
+            <article class="product-card" tabindex="0" data-id="p7" data-title="Premium Henley" data-category="tops" data-price="65" data-rating="4.7" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Premium Henley to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1576566588028-4147f3842f27?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1576566588028-4147f3842f27?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1576566588028-4147f3842f27?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1576566588028-4147f3842f27?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Premium Henley" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Premium Henley</h3>
+                <div class="product-rating" aria-label="Rated 4.7 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.7</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$65</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p7">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p7">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p7" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 8 (New Tops Product) -->
+            <article class="product-card" tabindex="0" data-id="p8" data-title="Organic Cotton Polo" data-category="tops" data-price="69" data-rating="4.5" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Organic Cotton Polo to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Organic Cotton Polo" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Organic Cotton Polo</h3>
+                <div class="product-rating" aria-label="Rated 4.5 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.5</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$69</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p8">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p8">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p8" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 9 (New Outerwear Product) -->
+            <article class="product-card" tabindex="0" data-id="p9" data-title="Alpine Parka" data-category="outerwear" data-price="249" data-rating="4.9" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Alpine Parka to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Alpine Parka" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Alpine Parka</h3>
+                <div class="product-rating" aria-label="Rated 4.9 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.9</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$249</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p9">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p9">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p9" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 10 (New Outerwear Product) -->
+            <article class="product-card" tabindex="0" data-id="p10" data-title="Lightweight Windbreaker" data-category="outerwear" data-price="119" data-rating="4.6" data-stock="low">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Lightweight Windbreaker to wishlist">♥</button>
+                <span class="stock low">Low stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1591047139829-d91aecb6caea?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1591047139829-d91aecb6caea?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Lightweight Windbreaker" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Lightweight Windbreaker</h3>
+                <div class="product-rating" aria-label="Rated 4.6 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.6</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$119</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p10">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p10">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p10" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 11 (New Pants Product) -->
+            <article class="product-card" tabindex="0" data-id="p11" data-title="Performance Joggers" data-category="pants" data-price="79" data-rating="4.8" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Performance Joggers to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1552902865-b72c031ac5ea?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1552902865-b72c031ac5ea?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Performance Joggers" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Performance Joggers</h3>
+                <div class="product-rating" aria-label="Rated 4.8 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.8</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$79</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p11">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p11">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p11" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 12 (New Pants Product) -->
+            <article class="product-card" tabindex="0" data-id="p12" data-title="Stretch Denim Jeans" data-category="pants" data-price="95" data-rating="4.7" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Stretch Denim Jeans to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1542272604-787c3835535d?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1542272604-787c3835535d?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1542272604-787c3835535d?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1542272604-787c3835535d?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Stretch Denim Jeans" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Stretch Denim Jeans</h3>
+                <div class="product-rating" aria-label="Rated 4.7 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.7</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$95</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p12">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p12">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p12" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 13 (New Shoes Product) -->
+            <article class="product-card" tabindex="0" data-id="p13" data-title="Urban Leather Boots" data-category="shoes" data-price="159" data-rating="4.8" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Urban Leather Boots to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1605812860427-4024433a70fd?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1605812860427-4024433a70fd?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1605812860427-4024433a70fd?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1605812860427-4024433a70fd?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1605812860427-4024433a70fd?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Urban Leather Boots" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Urban Leather Boots</h3>
+                <div class="product-rating" aria-label="Rated 4.8 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.8</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$159</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p13">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p13">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p13" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+            
+            <!-- Product Card 14 (New Shoes Product) -->
+            <article class="product-card" tabindex="0" data-id="p14" data-title="Comfort Loafers" data-category="shoes" data-price="109" data-rating="4.6" data-stock="in">
+              <div class="product-media">
+                <button class="wishlist" aria-pressed="false" aria-label="Add Comfort Loafers to wishlist">♥</button>
+                <span class="stock in">In stock</span>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1533867617858-e7b97e060509?fm=avif&auto=format&fit=crop&w=480&q=60 480w, https://images.unsplash.com/photo-1533867617858-e7b97e060509?fm=avif&auto=format&fit=crop&w=800&q=60 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1533867617858-e7b97e060509?fm=webp&auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1533867617858-e7b97e060509?fm=webp&auto=format&fit=crop&w=800&q=70 800w" sizes="(max-width: 680px) 100vw, 33vw">
+                  <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="Comfort Loafers" loading="lazy" />
+                </picture>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Comfort Loafers</h3>
+                <div class="product-rating" aria-label="Rated 4.6 out of 5">
+                  <span class="stars" aria-hidden="true">★★★★★</span>
+                  <span class="rating-val">4.6</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$109</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn-primary add-to-cart" data-id="p14">Add to Cart</button>
+                  <button class="btn btn-ghost quick-view" data-id="p14">Quick View</button>
+                </div>
+                <label class="compare">
+                  <input type="checkbox" class="compare-toggle" data-id="p14" />
+                  <span>Compare</span>
+                </label>
+              </div>
+            </article>
+          </div>
+          
+          <!-- Payment methods with updated design -->
+
+          <!-- End of product showcase section -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="./js/api.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/shop.js"></script>
+  </body>
+</html>
+
+
